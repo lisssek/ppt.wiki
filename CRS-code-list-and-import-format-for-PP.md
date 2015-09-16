@@ -14,4 +14,6 @@ the alternative label concept is used only if any of the above rules was used fo
 Format of excel spreadsheet:
 "Concept Scheme”, “concept” x3 , “altLabel”, “notation”, “definition"
 
-field “notations” relates to the CRS codes and DAC 5 code
+field “notations” relates to "CRS codes" and "DAC 5 code"
+
+field "definition" refers to  "the Clarifications / Additional notes on coverage" 
